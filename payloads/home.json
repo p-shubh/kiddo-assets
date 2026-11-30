@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "live-4",
+  "version": "live-5",
   "deliveryPolicy": {
     "freeAbove": 499
   },
   "theme": {
-    "primary": "#7B2CBF",
-    "background": "#F5EEFF",
+    "primary": "#FF9933",
+    "background": "#FFF5E6",
     "surface": "#FFFFFF",
     "text": "#3B2414",
     "accent": "#FFD166"
