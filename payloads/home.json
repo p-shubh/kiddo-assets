@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "live-1",
+  "version": "live-2",
   "deliveryPolicy": {
     "freeAbove": 499
   },
@@ -12,6 +12,32 @@
     "accent": "#FFD166"
   },
   "sections": [
+    {
+      "id": "event-art",
+      "type": "EVENT_BOOKING",
+      "props": {
+        "eventId": "evt-art-dec",
+        "title": "Messy Art Workshop",
+        "venue": "Kiddo Hub, HSR Layout",
+        "price": 34900,
+        "description": "Finger painting and clay for ages 3-7.",
+        "slots": [
+          {
+            "slotId": "slot-art-1",
+            "label": "3:00 PM",
+            "startsAt": "2026-12-13T15:00:00+05:30",
+            "seatsLeft": 15,
+            "action": {
+              "type": "BOOK_TICKET",
+              "payload": {
+                "eventId": "evt-art-dec",
+                "slotId": "slot-art-1"
+              }
+            }
+          }
+        ]
+      }
+    },
     {
       "id": "hero-welcome",
       "type": "BANNER_HERO",
@@ -1276,32 +1302,6 @@
             "url": "kiddo://orders/reorder"
           }
         }
-      }
-    },
-    {
-      "id": "event-art",
-      "type": "EVENT_BOOKING",
-      "props": {
-        "eventId": "evt-art-dec",
-        "title": "Messy Art Workshop",
-        "venue": "Kiddo Hub, HSR Layout",
-        "price": 34900,
-        "description": "Finger painting and clay for ages 3-7.",
-        "slots": [
-          {
-            "slotId": "slot-art-1",
-            "label": "3:00 PM",
-            "startsAt": "2026-12-13T15:00:00+05:30",
-            "seatsLeft": 15,
-            "action": {
-              "type": "BOOK_TICKET",
-              "payload": {
-                "eventId": "evt-art-dec",
-                "slotId": "slot-art-1"
-              }
-            }
-          }
-        ]
       }
     },
     {
