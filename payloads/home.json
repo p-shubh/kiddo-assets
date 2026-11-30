@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "live-3",
+  "version": "live-4",
   "deliveryPolicy": {
     "freeAbove": 499
   },
@@ -52,6 +52,13 @@
             "url": "kiddo://category/all"
           }
         }
+      }
+    },
+    {
+      "id": "new-widget-live",
+      "type": "NEW_COMPONENT_V2",
+      "props": {
+        "title": "Shiny new widget"
       }
     },
     {
