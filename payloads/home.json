@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "live-5",
+  "version": "live-1",
   "deliveryPolicy": {
     "freeAbove": 499
   },
@@ -13,38 +13,11 @@
   },
   "sections": [
     {
-      "id": "event-art",
-      "type": "EVENT_BOOKING",
-      "props": {
-        "eventId": "evt-art-dec",
-        "title": "Messy Art Workshop",
-        "venue": "Kiddo Hub, HSR Layout",
-        "price": 34900,
-        "description": "Finger painting and clay for ages 3-7.",
-        "slots": [
-          {
-            "slotId": "slot-art-1",
-            "label": "3:00 PM",
-            "startsAt": "2026-12-13T15:00:00+05:30",
-            "seatsLeft": 15,
-            "action": {
-              "type": "BOOK_TICKET",
-              "payload": {
-                "eventId": "evt-art-dec",
-                "slotId": "slot-art-1"
-              }
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "hero-welcome",
       "type": "BANNER_HERO",
       "props": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/p-shubh/kiddo-assets@v1.8.0/banners/banner-toyfest.webp",
-        "title": "Toy Fest is live",
-        "subtitle": "Up to 40% off top toys",
+        "imageUrl": "https://cdn.jsdelivr.net/gh/p-shubh/kiddo-assets@v1.8.0/banners/banner-default-text.webp",
+        "accessibilityLabel": "Kiddo Express. Everything for little ones. Delivered in 10 min. Diapers, wipes and more.",
         "aspectRatio": 2,
         "action": {
           "type": "DEEP_LINK",
@@ -52,13 +25,6 @@
             "url": "kiddo://category/all"
           }
         }
-      }
-    },
-    {
-      "id": "new-widget-live",
-      "type": "NEW_COMPONENT_V2",
-      "props": {
-        "title": "Shiny new widget"
       }
     },
     {
@@ -1310,6 +1276,32 @@
             "url": "kiddo://orders/reorder"
           }
         }
+      }
+    },
+    {
+      "id": "event-art",
+      "type": "EVENT_BOOKING",
+      "props": {
+        "eventId": "evt-art-dec",
+        "title": "Messy Art Workshop",
+        "venue": "Kiddo Hub, HSR Layout",
+        "price": 34900,
+        "description": "Finger painting and clay for ages 3-7.",
+        "slots": [
+          {
+            "slotId": "slot-art-1",
+            "label": "3:00 PM",
+            "startsAt": "2026-12-13T15:00:00+05:30",
+            "seatsLeft": 15,
+            "action": {
+              "type": "BOOK_TICKET",
+              "payload": {
+                "eventId": "evt-art-dec",
+                "slotId": "slot-art-1"
+              }
+            }
+          }
+        ]
       }
     },
     {
