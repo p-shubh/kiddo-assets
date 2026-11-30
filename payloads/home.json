@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "live-2",
+  "version": "live-3",
   "deliveryPolicy": {
     "freeAbove": 499
   },
   "theme": {
-    "primary": "#FF9933",
-    "background": "#FFF5E6",
+    "primary": "#7B2CBF",
+    "background": "#F5EEFF",
     "surface": "#FFFFFF",
     "text": "#3B2414",
     "accent": "#FFD166"
@@ -42,8 +42,9 @@
       "id": "hero-welcome",
       "type": "BANNER_HERO",
       "props": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/p-shubh/kiddo-assets@v1.8.0/banners/banner-default-text.webp",
-        "accessibilityLabel": "Kiddo Express. Everything for little ones. Delivered in 10 min. Diapers, wipes and more.",
+        "imageUrl": "https://cdn.jsdelivr.net/gh/p-shubh/kiddo-assets@v1.8.0/banners/banner-toyfest.webp",
+        "title": "Toy Fest is live",
+        "subtitle": "Up to 40% off top toys for every age",
         "aspectRatio": 2,
         "action": {
           "type": "DEEP_LINK",
